@@ -4,10 +4,452 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
 
+    <div class="flex w-[80%] m-auto pt-[2%] justify-between items-center">
+        <div class="text-[25px] font-bold">
+            <p>Physionic</p>
+        </div>
+        <div class="flex font-semibold max-sm:hidden items-center gap-[20px]">
+            <p>Home</p>
+            <p>Product</p>
+            <p>Pricing</p>
+            <p>Contact</p>
+        </div>
+        <div class="flex items-center gap-[10px] max-sm:hidden p-[12px_25px] rounded-[8px] bg-[#23A6F0] text-white">
+            <button>Get Quote Now</button>
+            <img src="./icn arrow-right .icn-xs.png" alt="">
+        </div>
+        <div class="items-center gap-[8px] hidden max-sm:flex">
+            <img src="./icn search .icn-xs.png" alt="">
+            <img src="./icn shopping-cart .icn-xs.png" alt="">
+            <img src="./icn menu .icn-xs.png" alt="">
+        </div>
+    </div>
     
+    <div class="flex flex-col gap-[20px] text-[#737373] text-[30px] items-center mt-[10%] mb-[10%]">
+        <p>Home</p>
+            <p>Product</p>
+            <p>Pricing</p>
+            <p>Contact</p>
+    </div>
+
+    <div class="bg-[url(./backgroundm.png)] w-[100%] mt-[1.5%] h-[110vh] max-sm:bg-[url(./backgroundmob.png)] max-sm:h-[190vh] max-sm:pt-[5%] max-sm:w-[100%] bg-no-repeat bg-center">
+        <div class="flex items-center w-[80%] m-auto justify-between max-sm:flex-col">
+            <div class="flex flex-wrap gap-[20px] flex-col w-[34%] max-sm:w-[80%] max-sm:text-center text-white">
+                <h1 class="text-[50px] font-bold">Meet the Best Hospital</h1>
+                <p class="text-[20px]">We know how large objects will act, but things on a small scale.</p>
+                <div class="flex items-center max-sm:flex-col  gap-[10px]">
+                    <button class="p-[12px_25px] rounded-[30px] bg-[#23A6F0] text-white">Get Quote Now</button>
+                    <button class="p-[12px_25px] rounded-[30px] bg-transparent text-white border-[1px] border-[white]">Learn More</button>
+                </div>
+            </div>
+            <div class="bg-white mt-[6%] max-sm:w-[80%] rounded-[10px] w-[40%] pt-[3%] pb-[3%]">
+                <div class="w-[85%] m-auto flex flex-col gap-[10px]">
+                    <h3 class="font-bold text-[30px] flex justify-center mb-[7%]">Book Appointment</h3>
+                    <div class="flex flex-col gap-[2px]">
+                        <label for="name" class="font-semibold">Name *</label>
+                        <input type="text" placeholder="Full Name * " class="bg-[#F9F9F9] outline-none rounded-[10px] border-[1px] border-[#E6E6E6] p-[10px_20px]" id="name">
+                    </div>
+                    <div class="flex flex-col gap-[2px]">
+                        <label for="email" class="font-semibold">Email address *</label>
+                        <input type="email" placeholder="example@gmail.com  " class="bg-[#F9F9F9] outline-none rounded-[10px] border-[1px] border-[#E6E6E6] p-[10px_20px]" id="email">
+                    </div>
+                    <div class="flex flex-col gap-[2px]">
+                        <label for="select1" class="font-semibold">Departement *</label>
+                        <select id="select1" class="bg-[#F9F9F9] text-[#737373] rounded-[10px] border-[1px] border-[#E6E6E6] p-[10px_20px] outline-none">
+                            <option>Please Select</option>
+                            <option>Please Select</option>
+                            <option>Please Select</option>
+                            <option>Please Select</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-col gap-[2px]">
+                        <label for="select1" class="font-semibold">Time *</label>
+                        <select id="select1" class="bg-[#F9F9F9] text-[#737373] rounded-[10px] border-[1px] border-[#E6E6E6] p-[10px_20px] outline-none">
+                            <option>4:00 Available</option>
+                            <option>6:00 Available</option>
+                            <option>8:00 Available</option>
+                            <option>10:00 Available</option>
+                        </select>
+                    </div>
+                    <button class="p-[12px_25px] rounded-[10px] mt-[9%] bg-[#23A6F0] text-white">Get Quote Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="flex mt-[7%] mb-[7%] max-sm:flex-wrap max-sm:w-[70%] max-sm:m-auto max-sm:pt-[10%] max-sm:pb-[10%]  flex-col items-center text-center justify-center">
+        <h2 class="text-[35px] font-bold">Leading Medicine</h2>
+        <p class="text-[#737373]">Problems trying to resolve the conflict between </p>
+        <p class="text-[#737373]">the two major realms of Classical physics: Newtonian mechanics </p>
+    </div>
+    <div class="flex items-center max-sm:flex-col max-sm:gap-[30px] w-[85%] m-auto justify-between mb-[10%]">
+
+        <div class="flex flex-col w-[31%] max-sm:w-[80%]">
+            <div class="flex bg-[#8EC2F2] rounded-t-[10px] text-white items-center justify-center gap-[8px] pt-[7%] pb-[7%]">
+                <img src="./icn-circle circle-md (1).png" class="w-[24%] max-sm:hidden" alt="">
+                <img src="./icn-circle circle-md primary-color.png" class="hidden max-sm:flex" alt="">
+                <p class="font-semibold">Emergency Case</p>
+            </div>
+            <div class="flex flex-col gap-[5px] pt-[6%] pb-[7%] border-[1px] pl-[16%] border-[#8EC2F2] rounded-[10px] items-around">
+                <p>-  The best products start<br> with Figma</p>
+                <p>- Design with real data</p>
+                <p>- Lightning fast prototyping</p>
+                <p>- Fastest way to organize</p>
+                <p>- Work at the speed of thought.</p>
+                <p class="text-[#23A6F0]">Learn More</p>
+            </div>
+        </div>
+        <div class="flex flex-col w-[31%] max-sm:w-[80%]">
+            <div class="flex bg-[#8EC2F2] rounded-t-[10px] text-white items-center justify-center gap-[10px] pt-[7%] pb-[7%]">
+                <img src="./icn-circle circle-md (1).png" class="w-[24%] max-sm:hidden" alt="">
+                <img src="./icn-circle circle-md primary-color.png" class="hidden max-sm:flex" alt="">
+                <p class="font-semibold">Cancer Care</p>
+            </div>
+            <div class="flex flex-col gap-[5px] pt-[6%] pb-[7%] border-[1px] pl-[16%] border-[#8EC2F2] rounded-[10px] items-around">
+                <p>-  The best products start<br> with Figma</p>
+                <p>- Design with real data</p>
+                <p>- Lightning fast prototyping</p>
+                <p>- Fastest way to organize</p>
+                <p>- Work at the speed of thought.</p>
+                <p class="text-[#23A6F0]">Learn More</p>
+            </div>
+        </div>
+        <div class="flex flex-col w-[31%] max-sm:w-[80%]">
+            <div class="flex bg-[#8EC2F2] rounded-t-[10px] text-white items-center justify-center gap-[8px] pt-[7%] pb-[7%]">
+                <img src="./icn-circle circle-md (1).png" class="w-[24%] max-sm:hidden" alt="">
+                <img src="./icn-circle circle-md primary-color.png" class="hidden max-sm:flex" alt="">
+                <p class="font-semibold">Health Queries</p>
+            </div>
+            <div class="flex flex-col gap-[5px] pt-[6%] pb-[7%] border-[1px] pl-[16%] border-[#8EC2F2] rounded-[10px] items-around">
+                <p>-  The best products start<br> with Figma</p>
+                <p>- Design with real data</p>
+                <p>- Lightning fast prototyping</p>
+                <p>- Fastest way to organize</p>
+                <p>- Work at the speed of thought.</p>
+                <p class="text-[#23A6F0]">Learn More</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="bg-[#FAFAFA] pt-[5%] pb-[4%]">
+
+
+    <div class="flex mt-[7%] mb-[7%] flex-col items-center max-sm:flex-wrap max-sm:w-[70%] max-sm:m-auto max-sm:pt-[10%] max-sm:pb-[10%] text-center justify-center">
+        <h2 class="text-[35px] font-bold">Leading Medicine</h2>
+        <p class="text-[#737373]">Problems trying to resolve the conflict between </p>
+        <p class="text-[#737373]">the two major realms of Classical physics: Newtonian mechanics </p>
+    </div>
+    <div class="w-[85%] max-sm:flex-col max-sm:gap-[30px] m-auto flex justify-between items-center">
+
+        <div class="w-[31%] max-sm:w-[75%] bg-white border-[1px] border-[#DEDEDE] pt-[2%] pb-[2%]">
+            <div class="w-[80%] m-auto items-start flex flex-col gap-[15px]">
+                <div class="flex items-center gap-[3px]">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bx-star.png" alt="">
+                </div>
+                <p class=" text-[#737373] flex flex-wrap w-[90%]">Slate helps you see how many 
+                    more days you need to work to 
+                    reach your financial goal.</p>
+                    <img src="./media circle-box xs-circle.png" alt="">
+                </div>
+        </div>
+        <div class="w-[31%] max-sm:w-[75%] bg-white border-[1px] border-[#DEDEDE] pt-[2%] pb-[2%]">
+            <div class="w-[80%] m-auto items-start flex flex-col gap-[15px]">
+                <div class="flex items-center gap-[3px]">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bx-star.png" alt="">
+                </div>
+                <p class=" text-[#737373] flex flex-wrap w-[90%]">Slate helps you see how many 
+                    more days you need to work to 
+                    reach your financial goal.</p>
+                    <img src="./media circle-box xs-circle (1).png" alt="">
+                </div>
+        </div>
+        <div class="w-[31%] max-sm:w-[75%] bg-white border-[1px] border-[#DEDEDE] pt-[2%] pb-[2%]">
+            <div class="w-[80%] m-auto items-start flex flex-col gap-[15px]">
+                <div class="flex items-center gap-[3px]">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bxs-star.png" alt="">
+                    <img src="./icn bx-star.png" alt="">
+                </div>
+                <p class=" text-[#737373] flex flex-wrap w-[90%]">Slate helps you see how many 
+                    more days you need to work to 
+                    reach your financial goal.</p>
+                    <img src="./media circle-box xs-circle (2).png" alt="">
+                </div>
+        </div>
+
+    </div>
+
+    <div class="flex mt-[10%] mb-[7%] flex-col max-sm:flex-wrap max-sm:w-[70%] max-sm:m-auto max-sm:pt-[10%] max-sm:pb-[10%] items-center text-center justify-center">
+        <h2 class="text-[35px] font-bold">FAQ</h2>
+        <p class="text-[#737373]">Problems trying to resolve the conflict between </p>
+        <p class="text-[#737373]">the two major realms of Classical physics: Newtonian mechanics </p>
+    </div>
+    <div class="w-[85%] m-auto grid max-sm:grid-cols-[1fr] grid-cols-[1fr_1fr_1fr] grid-rows-[160px_160px_160px] gap-[25px]">
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+        <div class="rounded-[10px] bg-white flex justify-center pt-[5%] items-start gap-[10px]">
+            <img src="./icnarrow-righticn-xs.png" alt="">
+            <div class="flex flex-col w-[70%] flex-wrap gap-[5px] items-start">
+                <h4 class="font-semibold text-[20px]">the quick fox jumps over the 
+lazy dog</h4>
+<p class="text-[#737373] text-[18px]">Things on a very small scale 
+behave like nothing </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex mt-[10%] mb-[7%] flex-col max-sm:flex-wrap max-sm:w-[70%] max-sm:m-auto max-sm:pt-[10%] max-sm:pb-[10%] items-center text-center justify-center">
+        <h2 class="text-[35px] font-bold">Pricing</h2>
+        <p class="text-[#737373]">Problems trying to resolve the conflict between </p>
+        <p class="text-[#737373]">the two major realms of Classical physics: Newtonian mechanics </p>
+    </div>
+    <div class="w-[80%] max-sm:flex-col max-sm:gap-[30px] max-sm:items-center m-auto flex justify-center items-end">
+        <div class="flex flex-col w-[28%] max-sm:w-[80%] pt-[4%] pb-[5%] border-[1px] border-[#23A6F0] rounded-[10px] gap-[20px] items-center">
+            <h2 class="text-[28px] font-bold">FREE</h2>
+            <p class="text-[#737373] text-center">Organize across all<br> apps by hand</p>
+            <div class="flex gap-[8px] items-center text-[#23A6F0]">
+                <p class="text-[50px] font-semibold">0</p>
+                <div class="flex flex-col gap-[3px] text-[14px]">
+                    <p class="font-semibold">$</p>
+                    <p>Per Month</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-[15px] items-start">
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs mute.png" class="w-[14%]" alt="">
+                    <p class="font-semibold">1GB  Cloud storage</p>
+                </div>
+                <div class="flex items-start gap-[4px]">
+                    <img src="./icn-circle circle-xs mute.png" class="w-[12%]" alt="">
+                    <p class="font-semibold">Email and community <br>support</p>
+                </div>
+            </div>
+                    <button class="p-[12px_25px] w-[90%] mt-[7%] rounded-[10px] bg-[#23A6F0] text-white">Try for free</button>
+        </div>
+
+        <div class="flex flex-col max-sm:w-[80%] w-[28%] text-white bg-[#252B42] pt-[8%] pb-[5%] rounded-[10px] gap-[20px] items-center">
+            <h2 class="text-[28px] font-bold">STANDARD</h2>
+            <p class="text-center">Organize across all<br> apps by hand</p>
+            <div class="flex gap-[8px] items-center text-[#23A6F0]">
+                <p class="text-[50px] font-semibold">9.99</p>
+                <div class="flex flex-col gap-[3px] text-[14px]">
+                    <p class="font-semibold">$</p>
+                    <p>Per Month</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-[15px] items-start">
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs mute.png" class="w-[14%]" alt="">
+                    <p class="font-semibold">1GB  Cloud storage</p>
+                </div>
+                <div class="flex items-start gap-[4px]">
+                    <img src="./icn-circle circle-xs mute.png" class="w-[12%]" alt="">
+                    <p class="font-semibold">Email and community <br>support</p>
+                </div>
+            </div>
+                    <button class="p-[12px_25px] w-[90%] mt-[7%] rounded-[10px] bg-[#23A6F0] text-white">Try for free</button>
+        </div>
+
+        <div class="flex flex-col max-sm:w-[80%] w-[28%] pt-[4%] pb-[5%] border-[1px] border-[#23A6F0] rounded-[10px] gap-[20px] items-center">
+            <h2 class="text-[28px] font-bold">PREMIUM</h2>
+            <p class="text-[#737373] text-center">Organize across all<br> apps by hand</p>
+            <div class="flex gap-[8px] items-center text-[#23A6F0]">
+                <p class="text-[50px] font-semibold">19.99</p>
+                <div class="flex flex-col gap-[3px] text-[14px]">
+                    <p class="font-semibold">$</p>
+                    <p>Per Month</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-[15px] items-start">
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs secondary-color-1.png" class="w-[10%]" alt="">
+                    <p class="font-semibold">Unlimited product updates</p>
+                </div>
+                <div class="flex items-center gap-[4px]">
+                    <img src="./icn-circle circle-xs mute.png" class="w-[14%]" alt="">
+                    <p class="font-semibold">1GB  Cloud storage</p>
+                </div>
+                <div class="flex items-start gap-[4px]">
+                    <img src="./icn-circle circle-xs mute.png" class="w-[12%]" alt="">
+                    <p class="font-semibold">Email and community <br>support</p>
+                </div>
+            </div>
+                    <button class="p-[12px_25px] w-[90%] mt-[7%] rounded-[10px] bg-[#23A6F0] text-white">Try for free</button>
+        </div>
+    </div>
+
+
+    </div>
+    
+    <div class="bg-[#252B42] text-white pt-[4%] pb-[4%]">
+        <div class="w-[85%] m-auto max-sm:flex-col max-sm:text-center max-sm:gap-[20px] flex items-center justify-between">
+            <div class="flex flex-col gap-[3px] w-[40%] max-sm:hidden">
+                <h2 class="font-semibold text-[45px]">Get In Touch</h2>
+                <p>The gradual accumulation of information about atomic and 
+small-scale behaviour during the first quarter of the 20th </p>
+            </div>
+            <p class="hidden max-sm:flex max-sm:font-semibold max-sm:text-[30px]">Subscribe For Latest<br> 
+Newsletter</p>
+            <div class="flex items-center">
+                <input type="email" placeholder="Your Email" class="outline-none border-none bg-white p-[16px_20px] text-[#737373]">
+                <button class="bg-[#23A6F0] border-[1px] border-white text-white p-[15px_20px]">Subscribe</button>
+            </div>
+        </div>
+    </div>
+    <div class="sbg-white pt-[4%] pb-[4%] text-[#737373]">
+        <div class="flex items-start justify-between max-sm:w-[50%] max-sm:gap-[25px] max-sm:flex-col w-[80%] m-auto">
+            <div class="flex flex-col gap-[15px] flex-wrap max-sm:w-[100%] w-[20%]">
+                <h2 class="text-[25px] font-semibold text-black">Get In Touch</h2>
+                <p>the quick fox jumps over the 
+lazy dog</p>
+<div class="flex items-center gap-[10px]">
+    <img src="./facebook (2).png" alt="">
+    <img src="./instagram (1).png" alt="">
+    <img src="./twitter (2).png" alt="">
+</div>
+            </div>
+            <div class="flex flex-col gap-[10px] max-sm:w-[100%] w-[20%]">
+                <h2 class="text-[25px] text-black font-semibold mb-[2%]">Company info</h2>
+                <p>About Us</p>
+                <p>Carrier</p>
+                <p>We are hiring</p>
+                <p>Blog</p>
+            </div>
+            <div class="flex flex-col gap-[10px] max-sm:w-[100%] w-[20%]">
+                <h2 class="text-[25px] text-black font-semibold mb-[2%]">Features</h2>
+                <p>Business Marketing</p>
+                <p>User Analytic</p>
+                <p>Live Chat</p>
+                <p>Unlimited Support</p>
+            </div>
+            <div class="flex flex-col gap-[10px] max-sm:w-[100%] w-[20%]">
+                <h2 class="text-[25px] text-black font-semibold mb-[2%]">Resources</h2>
+                <p>IOS & Android</p>
+                <p>Watch a Demo</p>
+                <p>Customers</p>
+                <p>API</p>
+            </div>
+        </div>
+    </div>
+    <div class="flex bg-[#FAFAFA] justify-center pt-[2%] max-sm:text-[20px] max-sm:mt-[5%] pb-[2%] text-[#737373] text-[14px] items-centrer">
+        <p class="max-sm:flex max-sm:flex-wrap max-sm:w-[55%] max-sm:text-center">Made With Love By Figmaland All Right Reserved </p>
+    </div>
     
 </body>
 </html>
